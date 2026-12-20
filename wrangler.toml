@@ -1,0 +1,25 @@
+name = "sonic2-mp"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+
+# SQLite-backed Durable Objects are available on the Workers FREE plan.
+[[durable_objects.bindings]]
+name = "ROOM"
+class_name = "Room"
+
+[[durable_objects.bindings]]
+name = "DIRECTORY"
+class_name = "Directory"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Room", "Directory"]
+
+[vars]
+# Comma separated list of the sites allowed to use this server, e.g. "https://sonic.example.com"
+ALLOWED_ORIGINS = "https://rapid-pine-3a03.danielscoreunder.workers.dev"
+# Optional, improves connectivity: Cloudflare Realtime TURN key id (the API token is stored as a secret, see README)
+TURN_KEY_ID = ""
+
+# To serve it from your own domain instead of *.workers.dev, uncomment and edit:
+# routes = [{ pattern = "yoursite.com/mp/*", zone_name = "yoursite.com" }]
