@@ -17,7 +17,7 @@ new_sqlite_classes = ["Room", "Directory"]
 
 [vars]
 # Comma separated list of the sites allowed to use this server, e.g. "https://sonic.example.com"
-ALLOWED_ORIGINS = "https://rapid-pine-3a03.danielscoreunder.workers.dev"
+ALLOWED_ORIGINS = "https://sonic2webport2013.danielscoreunder.workers.dev,https://rapid-pine-3a03.danielscoreunder.workers.dev"
 # Optional, improves connectivity: Cloudflare Realtime TURN key id (the API token is stored as a secret, see README)
 TURN_KEY_ID = ""
 
