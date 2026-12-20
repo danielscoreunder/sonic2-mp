@@ -1,5 +1,5 @@
 name = "sonic2-mp"
-main = "src/index.js"
+main = "index.js"
 compatibility_date = "2025-06-01"
 
 # SQLite-backed Durable Objects are available on the Workers FREE plan.
